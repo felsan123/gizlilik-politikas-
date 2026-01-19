@@ -1,0 +1,46 @@
+Privacy Policy
+This Privacy Policy explains how {{lingofresh}} (the “App”) collects, uses, and protects user
+and device data.
+Information We Collect
+The App collects and processes the following types of data:
+1. Information Provided by the User
+• Username(Nickname)
+This information is used solely for creating and managing user accounts.
+2. Device and Usage Information
+• Device model and operating system version
+• Unique device identifiers (such as advertising ID)
+• In-app interactions
+• Crash reports and performance data
+3. Automatically Collected Information
+• IP address (indirectly)
+• Cookies or similar technologies via SDKs
+How We Use the Information
+Collected data is used for the following purposes: - Creating and managing user accounts -
+Providing and improving app functionality - Debugging and performance analysis -
+Preventing fraud and misuse - Displaying advertisements
+Third-Party Services
+The App uses the following third-party services: - Google Firebase & Firestore:
+Authentication, database services, analytics, and crash reporting (Crashlytics) - Google
+AdMob: Displaying in-app advertisements
+These services may collect and process data according to their own privacy policies.
+Data Sharing
+User data is not sold or shared with third parties except when required by law or when
+shared with the above service providers strictly for providing app functionality.
+Data Storage and Security
+Data is securely stored on Google Firebase servers. Reasonable technical and
+administrative measures are taken to protect data against unauthorized access.
+Children’s Privacy
+The App is intended for children under the age of 13.
+Accordingly: - Personal data is collected only to the extent necessary for app functionality -
+The App complies with Google Play Families Policy and Children’s Advertising
+requirements - Appropriate measures are taken to obtain parental consent where required
+User Rights
+In accordance with applicable laws, users have the right to: - Access their personal data -
+Request correction of inaccurate data - Request deletion of their account and associated
+data
+Changes to This Privacy Policy
+This Privacy Policy may be updated from time to time. Any changes will be posted on this
+page and become effective immediately.
+Contact Us
+If you have any questions about this Privacy Policy, please contact us: - Email:
+{{fatihelsan@gmail.com}} - Developer: {{felsan}}
